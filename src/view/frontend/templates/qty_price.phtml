@@ -1,0 +1,17 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+use Infrangible\BundleOptionQtyPrice\Block\QtyPrice;
+use Magento\Framework\Escaper;
+
+/** @var QtyPrice $block */
+/** @var Escaper $escaper */
+?>
+<div hidden data-option-bundle-quantities="<?= $escaper->escapeHtmlAttr($block->getConfig(), false) ?>"></div>
